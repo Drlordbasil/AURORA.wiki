@@ -7,6 +7,7 @@ Before you begin, ensure you have the following installed on your system:
 
 1. **Python 3.12** - [Download Python](https://www.python.org/downloads/)
 2. **Git** - [Download Git](https://git-scm.com/downloads)
+3. **ollama**
 
 #### Installation
 
@@ -24,54 +25,13 @@ Before you begin, ensure you have the following installed on your system:
     ```
     pip install -r requirements.txt
     ```
+3. **run main.py***
+    honestly this is how easy it can be 'python main.py' if in same folder bruv. 
+it'll open up this window on your web browser: 
+![image](https://github.com/Drlordbasil/AURORA/assets/126736516/5be2c081-2378-49f1-9f44-5f84715f6b5b)
 
-3. **Download Models**
 
-    Ensure you have the necessary models downloaded and configured from Groq and Ollama.
+If not, ask me drlordbasil@gmail.com for help or ask an AI chatbot.
 
-    - Groq Models: [Groq Models Documentation](https://console.groq.com/docs/models)
-    - Ollama Models: [Ollama Embedding Models](https://ollama.com/blog/embedding-models), [Ollama Llama3](https://ollama.com/library/llama3)
 
-4. **Setup Environment Variables**
-
-    You may need to set up environment variables for accessing certain APIs. Add them to your environment or a `.env` file in the project directory.
-
-    ```
-    GROQ_API_KEY=your_groq_api_key
-
-    ```
-
-5. **Install Ollama Python Library**
-
-    Install the Ollama Python library:
-    ```
-    pip install ollama
-    ```
-
-    Ensure you have a local Ollama server running. You can download and set up the server by running:
-    ```
-    curl https://ollama.ai/install.sh | sh
-    ollama serve
-    ```
-
-6. **Using the Ollama Python Library**
-
-    Here is a basic example of how to use the Ollama Python library to interact with a language model:
-    ```python
-    import ollama
-
-    response = ollama.chat(model='llama3', messages=[
-        {'role': 'user', 'content': 'Why is the sky blue?'}
-    ])
-    print(response['message']['content'])
-    ```
-
-    For more advanced usage, including streaming responses and custom clients, refer to the [Ollama documentation](https://github.com/ollama/ollama-python)【22†source】【23†source】【24†source】【25†source】【26†source】.
-
-#### Running the Application
-
-To start the application, run:
-```
-python main.py
-```
 
